@@ -1,0 +1,9 @@
+name: QCWorldGuardFlags
+version: '1.0-SNAPSHOT'
+main: org.queercraft.qCWorldGuardFlags.QCWorldGuardFlags
+api-version: '1.21'
+prefix: QCWorldGuardFlags
+authors: [ colserra ]
+description: Custom WorldGuard flags for the Queercraft server.
+website: queercraft.net
+depend: [WorldGuard]
